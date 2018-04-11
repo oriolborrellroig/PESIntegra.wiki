@@ -1,5 +1,6 @@
 Codi:
-PostService service = ServiceManager.getPostService();
+
+	PostService service = ServiceManager.getPostService();
         Call<Post> createCall = service.getPost("2");
         createCall.enqueue(new Callback<Post>() {
             @Override
@@ -11,6 +12,7 @@ PostService service = ServiceManager.getPostService();
                 recyclerView.setItemAnimator(new DefaultItemAnimator());
                 recyclerView.setAdapter(listAdapter);
             }
+
             @Override
             public void onFailure(Call<Post> call, Throwable t) {
             }
@@ -27,3 +29,5 @@ Pasos:
 
 
 	Aquest codi exmple agafa el post amb id = 2 de la BD i el posa com a llista de posts a la pantalla inicial de la app.
+
+
