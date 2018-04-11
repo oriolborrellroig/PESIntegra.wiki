@@ -1,3 +1,4 @@
+Codi:
 PostService service = ServiceManager.getPostService();
         Call<Post> createCall = service.getPost("2");
         createCall.enqueue(new Callback<Post>() {
@@ -10,7 +11,6 @@ PostService service = ServiceManager.getPostService();
                 recyclerView.setItemAnimator(new DefaultItemAnimator());
                 recyclerView.setAdapter(listAdapter);
             }
-
             @Override
             public void onFailure(Call<Post> call, Throwable t) {
             }
